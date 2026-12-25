@@ -1,7 +1,7 @@
 # Vantablack
 
 Minimalist desktop browser built with Python, PyQt6 and QtWebEngine. Pure black-and-white
-interface with slightly rounded corners, animated tabs and panels, and the cowboy emblem as logo.
+interface with slightly rounded corners, animated tabs and panels, and the incognita emblem as logo.
 
 ## Run from source (Windows)
 
